@@ -181,7 +181,7 @@ ProcessorCount(nproc)
 externalproject_add(dem2mosaic
     DEPENDS           opencv 
     GIT_REPOSITORY    https://github.com/NathanMOlson/dem2mosaic
-    GIT_TAG           0980c63a43ee27db9446409f7b25945042de0f1a
+    GIT_TAG           e870ecb6f47e0b08adecc9cdac4812c45006b957
     PREFIX            ${SB_BINARY_DIR}/dem2mosaic
     SOURCE_DIR        ${SB_SOURCE_DIR}/dem2mosaic
     CMAKE_ARGS        -DCMAKE_INSTALL_PREFIX:PATH=${SB_INSTALL_DIR} 
